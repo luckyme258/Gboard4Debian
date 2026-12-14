@@ -29,7 +29,6 @@ M哥	mge	1
 飞翔	feix	1
 如花似玉	ruhua	1
 飞花似雨，落我肩头	feih	1
-luckyme258@users.noreply.github.com	em	1
 Python	py	1
 Java	ja	1
 git status	gs	1

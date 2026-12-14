@@ -20,7 +20,6 @@ feil	飞流直下三千尺	zh-CN
 feix	飞翔	zh-CN	
 ruhua	如花似玉	zh-CN	
 feih	飞花似雨，落我肩头	zh-CN	
-em	luckyme258@users.noreply.github.com	zz	
 py	Python	zz	
 ja	Java	zz	
 gs	git status	zz	
